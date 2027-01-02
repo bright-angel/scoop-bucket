@@ -1,10 +1,10 @@
 {
-    "version": "5.3.1",
+    "version": "5.4.1",
     "description": "HaENet - 网络数据包高亮与提取工具，为安全测试人员提供高效操作",
     "homepage": "https://github.com/overspace-labs/HaE",
     "license": "unknown",
-    "url": "https://github.com/overspace-labs/HaE/releases/download/HaENet-5.3.1/HaENet-5.3.1.jar#/HaE.jar",
-    "hash": "sha256:0ec59d60aaaa000968ef9d358fc6fbfd477c3fb7d15644454a6d0efe3110e76d",
+    "url": "https://github.com/overspace-labs/HaE/releases/download/HaENet-5.4.1/HaENet-5.4.1.jar#/HaE.jar",
+    "hash": "18bc96f3111e756fe0f9a862c2d71927ce4a848c9c83f0e66a5e3f252aec2ce1",
     "checkver": {
         "url": "https://api.github.com/repos/overspace-labs/HaE/releases",
         "regex": "HaENet-([\\d.]+)"
